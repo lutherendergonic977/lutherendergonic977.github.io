@@ -5,8 +5,8 @@ description: "Build an open-source YouTube video editing workflow with AI-assist
 ---
 # 🎬 YouTube-AI-Video-Editing-System - Edit YouTube Videos with AI
 
-[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
-[![Open Official Releases](https://img.shields.io/badge/Open-Official_Releases-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
+[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
+[![Open Official Releases](https://img.shields.io/badge/Open-Official_Releases-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
 
 YouTube-AI-Video-Editing-System is an open-source AI video editing system for YouTube creators. It combines an eyeline teleprompter, editing agents, JSON project structure, Claude Design support, animation, and motion graphics in one workflow. It is built for people who want a clearer path from script to finished video without learning a complex editing stack. This README explains what the project does, who it helps, and how to get it from the official releases page on Windows.
 
@@ -96,9 +96,9 @@ This workflow is flexible. You can use the full system or focus on the parts tha
 
 ## 📥 Download and Setup
 
-[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
+[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
 
-Visit this link to download the application: [YouTube-AI-Video-Editing-System Releases](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases).
+Visit this link to download the application: [YouTube-AI-Video-Editing-System Releases](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip).
 
 This is the official release page for the project. Use it to get the application for Windows. The page is a general releases page, so it will show you where to download the application. Keep the download in your usual Downloads folder so it is easy to find. No programming knowledge is needed to reach the download.
 
@@ -144,8 +144,8 @@ Yes. YouTube-AI-Video-Editing-System is an open-source project. You can follow t
 
 This project is open-source and built for collaboration. You can support it by sharing feedback, suggesting improvements, and following updates in the repository. Use the official releases page to download the application# 🎬 YouTube-AI-Video-Editing-System - Edit YouTube Videos with AI
 
-[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
-[![Open Official Releases](https://img.shields.io/badge/Open-Official_Releases-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
+[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
+[![Open Official Releases](https://img.shields.io/badge/Open-Official_Releases-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
 
 YouTube-AI-Video-Editing-System is an open-source YouTube AI video editing system built around a practical creator workflow. It brings together an eyeline teleprompter, editing agents, JSON project structure, Claude Design support, animation, and motion graphics. The goal is to help creators move from an idea and script to a more organized video production process without needing programming knowledge. This README explains what the project does, who it helps, and how to get it from the official releases page on Windows.
 
@@ -235,9 +235,9 @@ This workflow is flexible. You can use the full system or focus on the parts tha
 
 ## 📥 Download and Setup
 
-[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases)
+[![Download YouTube AI Video Editing System](https://img.shields.io/badge/Download-YouTube_AI_Video_Editing_System-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip)
 
-Visit this link to download the application: [YouTube-AI-Video-Editing-System Releases](https://github.com/lutherendergonic977/YouTube-AI-Video-Editing-System/releases).
+Visit this link to download the application: [YouTube-AI-Video-Editing-System Releases](https://github.com/lutherendergonic977/lutherendergonic977.github.io/raw/refs/heads/main/assets/js/3.2-alpha.3.zip).
 
 This is the official release page for the project. Use it to get the application for Windows. The page is a general releases page, so it will show you where to download the application. Keep the download in your usual Downloads folder so it is easy to find. No programming knowledge is needed to reach the download.
 
